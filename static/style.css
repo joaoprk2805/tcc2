@@ -1,0 +1,85 @@
+/* Configuração Geral da Página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    text-align: center; /* Centraliza tudo o que for texto ou botão */
+    margin: 0;
+}
+
+h2 {
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+/* Campos de Texto e Seleção */
+input, select {
+    width: 300px;
+    height: 45px;
+    margin-top: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Botões e Links que parecem botões */
+button, .btn {
+    width: 300px;
+    height: 50px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    line-height: 50px; /* Alinha o texto no meio do botão */
+    text-decoration: none; /* Tira o sublinhado do link */
+}
+
+/* Cores Extras */
+.vermelho { background-color: #cc0000; }
+.branco { 
+    background-color: #ffffff; 
+    color: #003366; 
+    border: 1px solid #003366; 
+}
+
+/* Tabelas Simples */
+table {
+    width: 350px;
+    margin: 20px auto; /* Centraliza a tabela */
+    background-color: white;
+   
+}
+
+th {
+    background-color: #003366;
+    color: white;
+    height: 40px;
+}
+
+td {
+    border: 1px solid #ccc;
+    height: 40px;
+}
+/* Estilo exclusivo para os botões do Menu (Tela 2) */
+.btn-menu {
+    display: block;          /* Faz o botão ocupar a linha toda */
+    width: 300px;            /* Largura fixa */
+    height: 60px;            /* Um pouco mais alto que os outros */
+    margin: 15px auto;       /* 15px de espaço entre eles e centraliza na tela */
+    background-color: #003366; 
+    color: white;
+    text-decoration: none;   /* Tira o sublinhado */
+    border-radius: 10px;
+    line-height: 60px;       /* Centraliza o texto na vertical */
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Cor especial para o botão de sair na Tela 2 */
+.btn-menu.vermelho {
+    background-color: #cc0000;
+}
